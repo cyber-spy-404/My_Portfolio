@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Md Aswif Reza Sarkar</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    @media print {
+      body {
+        background-color: white !important;
+        color: black !important;
+        padding: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .shadow-lg {
+        box-shadow: none !important;
+        border: none !important;
+      }
+      .rounded-xl {
+        border-radius: 0 !important;
+      }
+      .max-w-4xl {
+        max-width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased p-4 sm:p-8 min-h-screen flex flex-col justify-between">
+  
+  <div class="max-w-4xl mx-auto w-full bg-white p-6 sm:p-10 shadow-lg border border-gray-100 rounded-xl relative overflow-hidden">
+    <!-- Quick Print Floating Button -->
+    <div class="absolute top-6 right-6 no-print">
+      <button onclick="window.print()" class="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-md transition-all duration-300 transform hover:-translate-y-0.5">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+        </svg>
+        Print / Save PDF
+      </button>
+    </div>
+
+    <!-- Resume Header -->
+    <div class="border-b border-gray-100 pb-6 mb-6">
+      <h1 class="font-display text-3xl sm:text-4xl font-bold text-gray-900 leading-tight">MD ASWIF REZA SARKAR</h1>
+      <p class="text-blue-600 font-semibold text-lg sm:text-xl mt-1 font-display">Full-Stack Developer & AI Automation Specialist</p>
+      
+      <!-- Contact Info Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 mt-4 text-sm text-gray-600">
+        <div class="flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+          <a href="mailto:mdaswifrezasarkar@gmail.com" class="hover:text-blue-600 transition-colors">mdaswifrezasarkar@gmail.com</a>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+          <span>+91 7407585826</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <span>West Bengal, India</span>
+        </div>
+        <div class="flex items-center gap-2 col-span-1 sm:col-span-2 md:col-span-3">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-500 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+          </svg>
+          <a href="https://linkedin.com/in/md-aswif-reza-sarkar-86459737b" target="_blank" class="hover:text-blue-600 transition-colors">linkedin.com/in/md-aswif-reza-sarkar-86459737b</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile -->
+    <div class="mb-6">
+      <h2 class="font-display text-lg font-bold text-gray-900 border-b border-gray-100 pb-2 mb-3 uppercase tracking-wider">Profile</h2>
+      <p class="text-gray-700 leading-relaxed text-sm">
+        Computer Science undergraduate focused on Full-Stack Development, AI Automation, and Cybersecurity, with a specialized interest in Digital Forensics. Experienced building scalable systems using AI-assisted development, automation workflows, and secure backend architectures.
+      </p>
+    </div>
+
+    <!-- Technical Stack -->
+    <div class="mb-6">
+      <h2 class="font-display text-lg font-bold text-gray-900 border-b border-gray-100 pb-2 mb-3 uppercase tracking-wider">Technical Stack</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2 text-sm text-gray-700">
+        <div class="flex justify-between items-center py-1.5 border-b border-gray-50">
+          <span class="font-medium">Python</span>
+          <span class="text-blue-600 font-bold">Expert</span>
+        </div>
+        <div class="flex justify-between items-center py-1.5 border-b border-gray-50">
+          <span class="font-medium">React / HTML / CSS</span>
+          <span class="text-blue-600 font-bold">Advanced</span>
+        </div>
+        <div class="flex justify-between items-center py-1.5 border-b border-gray-50">
+          <span class="font-medium">AI Automation & Workflows</span>
+          <span class="text-blue-600 font-bold">Expert</span>
+        </div>
+        <div class="flex justify-between items-center py-1.5 border-b border-gray-50">
+          <span class="font-medium">Backend APIs</span>
+          <span class="text-blue-600 font-bold">Advanced</span>
+        </div>
+        <div class="flex justify-between items-center py-1.5 border-b border-gray-50">
+          <span class="font-medium">Cybersecurity & Defenses</span>
+          <span class="text-blue-600 font-bold">Intermediate</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project Highlights -->
+    <div class="mb-6">
+      <h2 class="font-display text-lg font-bold text-gray-900 border-b border-gray-100 pb-2 mb-3 uppercase tracking-wider">Project Highlights</h2>
+      
+      <!-- Project 1 -->
+      <div class="mb-4">
+        <h3 class="font-bold text-gray-950 text-base">AI-Assisted School Management System</h3>
+        <ul class="list-disc pl-5 mt-1.5 space-y-1 text-gray-700 text-sm">
+          <li>Reduced manual administrative operations and workloads by <strong>85%</strong>.</li>
+          <li>Engineered functional system modules supporting over <strong>1,000+ students</strong>.</li>
+          <li>Implemented secure multi-role authentication, dashboard telemetry, attendance logging, marks management, and payments operations.</li>
+        </ul>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="mb-4">
+        <h3 class="font-bold text-gray-950 text-base">Automation & Workflow Integration</h3>
+        <ul class="list-disc pl-5 mt-1.5 space-y-1 text-gray-700 text-sm">
+          <li>Built custom WhatsApp communication triggers and alert pipelines using <strong>n8n</strong>.</li>
+          <li>Designed and optimized high-performance workflows using <strong>Moltbot</strong> integrations.</li>
+        </ul>
+      </div>
+
+
+    </div>
+
+    <!-- Education -->
+    <div class="mb-6">
+      <h2 class="font-display text-lg font-bold text-gray-900 border-b border-gray-100 pb-2 mb-3 uppercase tracking-wider">Education</h2>
+      <div class="flex justify-between items-start flex-wrap gap-1 text-sm">
+        <div>
+          <h3 class="font-bold text-gray-900">B.Sc. in Computer Science</h3>
+          <span class="text-gray-600">Undergraduate &mdash; Completed 4th Semester</span>
+        </div>
+        <span class="text-gray-500 font-medium">Expected Graduation: 2027 &ndash; 2028</span>
+      </div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="mb-6">
+      <h2 class="font-display text-lg font-bold text-gray-900 border-b border-gray-100 pb-2 mb-3 uppercase tracking-wider">Certifications & Experience</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-700">
+        <div class="flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Cyber Security Internship &mdash; Krutanic Solutions</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Deloitte Cyber Job Simulation Certificate</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Foundations of Cybersecurity &mdash; Coursera</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Microsoft Cyber Security Course</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
